@@ -193,3 +193,5 @@ while True:  ## Solicita y validar la cédula
 
 # Imprimir el rol de pagos final
 Empleado_ingreso.imprimir_rol_pagos()
+# Pausa antes de salir 
+input("Presiona la tecla Enter para salir...")
