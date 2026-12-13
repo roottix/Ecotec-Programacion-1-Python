@@ -1,5 +1,5 @@
 ## Sistema de Nomina Empleado
-#Nombre del archivo: nominaempleado-Ruiz_v1.py
+#Nombre del archivo: nominaempleado-Ruiz_v1.0.py
 #Autor: Jhonatan Ruiz <rootti@icloud.com>
 #Creado: 2026-12-09
 #Version: 1.0
